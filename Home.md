@@ -6,5 +6,5 @@ Here you will be able to find complete ConnectionLogger documentation.
 ## What is ConnectionLogger?
 ConnectionLogger is simple and lightweight plugin which logs player connects and disconnects to database
 
-## Have you found a bug or want feature implemented?
+## Have you found a bug or want a feature implemented?
 Please open an issue and I will respond as fast as possible
